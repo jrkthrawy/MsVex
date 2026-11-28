@@ -1,0 +1,61 @@
+Vex Bot Privacy Policy
+Last updated: Nov 27, 2026
+Overview
+Vex is an AI chat bot for adults, and this policy explains what information it collects, how that information is used, and who receives it. Vex is operated by joker2008_reborn ("we", "us") for the Bound Desires Discord server.
+You must be 18 or older to use Vex. By using Vex you agree to this policy. If you do not agree, please do not use the bot.
+Information we collect
+Vex stores only what it needs to work, and most of it is information you choose to give.
+• Profile details. Your Discord user ID is stored together with whatever you choose to set using Vex's profile commands: your opt-in status, the title you want to be called, your hard limits and any notes about yourself. These are saved in a database on the computer that runs the bot.
+• Messages in the roleplay channel. Vex reads messages that mention it, reply to it, or belong to an active roleplay scene, and in any channel set up for free chat. The most recent messages (up to 24 per channel) and the display names of recent speakers are held in the bot's memory so Vex can keep a conversation going. They are not saved to the database and are lost when the bot restarts or someone runs the reset command.
+• GIF moderation records. When a moderator adds or blocks a GIF link, the link and the moderator's Discord user ID are saved.
+• Technical logs. The bot may print error messages on the operator's computer so problems can be fixed.
+Vex ignores messages in other channels and does not store them. We do not ask for your real name, email address, location or payment details.
+How we use information
+We use information only to run Vex and keep the community safe.
+• To write Vex's replies, roleplay scenes, roasts and GIF choices.
+• To honor your opt-in status, your title and your hard limits.
+• To let moderators remove or block GIFs that should not be posted.
+• To find and fix technical problems.
+We do not sell your information, use it for advertising, or build marketing profiles from it.
+Who receives information
+Vex relies on a few outside services. Each one receives only the information needed for its job, and each handles it under its own terms and privacy policy.
+Recipient
+What it receives
+Why
+Discord
+Everything you post and every command you use, as with any Discord message
+Discord delivers messages to the bot and shows its replies
+Anthropic (AI provider)
+Recent conversation text, plus the display name, opt-in status, title, limits and notes of recent speakers
+To generate Vex's replies
+Giphy
+Search words only
+To find reaction GIFs and suggestive GIFs
+RedGifs (only if the operator turns it on)
+The operator's API credentials and a category search term
+To find GIFs for a category. No member information is sent
+We do not share your information with anyone else, except where the law requires it.
+How long we keep it
+You can delete everything Vex has stored about you at any time with the forget-me command.
+• Profile details stay until you delete them. Opting out turns off dominant play but keeps your saved title, limits and notes, so use the forget-me command to remove them.
+• Conversation memory exists only while the bot is running. It is cleared when the bot restarts or when someone uses the reset command.
+• GIF library and block list entries stay until a moderator removes them.
+• Backups. If the operator keeps copies of the database file, a deleted record may remain in older copies until they are replaced.
+Messages you post in Discord stay in Discord until you or a moderator delete them there. Anthropic, Giphy and RedGifs keep any information they receive under their own policies.
+Your choices and rights
+You control your own profile through Vex's commands.
+• /optin and /optout turn dominant play on or off for you.
+• /limits, /title and /about set or change your saved details.
+• /forgetme deletes everything Vex has stored about you.
+You can also stop at any time by no longer messaging Vex or by leaving the server.
+Depending on where you live, you may have extra legal rights, such as seeing, correcting or deleting your information. To use them, contact us using the details below and we will respond within a reasonable time.
+Age restriction
+Vex is for adults only. We do not knowingly collect information from anyone under 18, and the bot's adult features work only in age-restricted channels.
+To opt in, you confirm that you are 18 or older. We cannot verify that confirmation, so it relies on your honesty. If we learn that someone under 18 has used Vex, we will delete their stored profile and may block them from using the bot. If you believe a minor is using Vex, please tell a moderator or contact us right away.
+Security
+Stored profile details sit in a database file on the operator's computer, and the bot's access keys are kept in a private configuration file. Only the operator should have access to either one.
+No system is completely secure, so we cannot promise that your information will never be exposed. If a breach affects your information, we will tell you as the law requires.
+Changes to this policy
+We may update this policy when Vex changes or the law requires it. The date at the top shows the latest version, and we will announce significant changes in the server. If you keep using Vex after a change, you accept the updated policy.
+Contact
+Questions, requests to access or delete your information, or concerns about a minor using Vex can go to joker2008_reborn or to the moderators of Bound Desires on Discord.
